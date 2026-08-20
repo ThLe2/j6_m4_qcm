@@ -1,0 +1,52 @@
+QCM du module 4 — J6 Crédit immobilier (1/3)
+=============================================
+Dernière activité du module 4, dernier module de la journée 6.
+À configurer en DÉPÔT DE FICHIER.
+PDF : Attestation_J6_M4_<NOM>_<Prénom>_<date>.pdf
+
+CONTENU — 17 questions, environ 30 minutes
+  A · Le contenu du TAEG ......................... 5 questions (4 à choix)
+  B · TAEG et TEG ................................ 4 questions (3 à choix)
+  C · L'usure .................................... 3 questions (3 à choix)
+  D · Fixe, variable, capé ....................... 3 questions (2 à choix)
+  E · Échéances et amortissement ................. 2 questions (1 à choix)
+
+13 à choix (notées) et 4 rédigées au format examen. Seuil : 70 %.
+Copier-coller désactivé. Une seule attestation par session.
+
+TROIS POINTS D'ATTENTION POUR LE FORMATEUR
+------------------------------------------
+1. LE CRITÈRE DU TAEG EST UNIQUE : tout ce qui CONDITIONNE L'OCTROI du crédit.
+   Les FRAIS DE NOTAIRE D'ACQUISITION en sont EXCLUS — ils sont dus que le bien
+   soit financé ou payé comptant. Les FRAIS DE GARANTIE y entrent lorsqu'ils sont
+   déterminables. Les deux sont perçus par le même notaire : c'est le
+   conditionnement qui départage, pas l'identité de celui qui encaisse.
+
+2. TAEG ≠ TEG. Méthode équivalente (actuarielle) contre méthode proportionnelle ;
+   particuliers contre professionnels et personnes morales de droit public ; le
+   TAEG est légèrement supérieur à données identiques.
+
+3. Le TAUX CAPÉ n'est pas un taux fixe déguisé : c'est un taux VARIABLE dont la
+   variation est plafonnée. Le client supporte la hausse jusqu'au cap.
+
+CHIFFRES : ils ont été CALCULÉS ET VÉRIFIÉS en interne, et sont reproductibles.
+AUCUN SEUIL D'USURE n'est chiffré dans les supports — il change chaque trimestre.
+
+DEUX RÉSERVES DOCUMENTAIRES
+---------------------------
+· La liste des éléments inclus et exclus du TAEG provient de sources secondaires
+  concordantes : à confirmer sur les articles R. 314-4 et suivants avant de la
+  présenter comme exhaustive.
+· Les références de pourvoi relatives aux parts sociales n'ont pas été vérifiées
+  sur les décisions : la règle est énoncée sans les citer.
+
+POINT DE VIGILANCE TRANSVERSAL
+------------------------------
+Les articles L. 314-1 et suivants sont COMMUNS au crédit à la consommation et au
+crédit immobilier. Une modification apportée pour la consommation — notamment au
+20 novembre 2026 — peut toucher un texte que l'immobilier applique aussi.
+
+  <iframe src="https://<compte>.github.io/<depot>/j6_m4_qcm/"
+          width="100%" height="1000" frameborder="0" allowfullscreen allow="fullscreen"></iframe>
+
+TMK Performances - N° Siret : 49841924100027 - Code NAF : 8559A
